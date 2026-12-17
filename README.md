@@ -1,18 +1,18 @@
-# claude-plugins
+# agent-plugins
 
-Claude Code plugins of vulpes-facility.
+Agent plugins maintained by vulpes-facility.
 
 ## Install
 
 ```
-claude plugin marketplace add vulpes-facility/claude-plugins
+claude plugin marketplace add vulpes-facility/agent-plugins
 claude plugin install <plugin>@vulpes
 ```
 
 For vvorkflow mail in Codex, use the same marketplace.
 
 ```
-codex plugin marketplace add vulpes-facility/claude-plugins
+codex plugin marketplace add vulpes-facility/agent-plugins
 codex plugin add vvorkflow-mail@vulpes
 ```
 

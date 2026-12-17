@@ -1,6 +1,6 @@
 {
   "name": "vulpes",
-  "description": "Claude Code plugins of vulpes-facility, such as gh-vulpes-shapeup and vwiki.",
+  "description": "Agent plugins maintained by vulpes-facility.",
   "owner": {
     "name": "vulpes-facility",
     "url": "https://github.com/vulpes-facility"
