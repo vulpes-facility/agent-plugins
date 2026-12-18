@@ -31,9 +31,10 @@
       "source": {
         "source": "git-subdir",
         "url": "https://github.com/vulpes-facility/vvorkflow.git",
-        "path": "plugins/vvorkflow-mail"
+        "path": "plugins/vvorkflow-mail",
+        "sha": "168de5ef9c69f890b8b3e4c0a9f9728dc4ab7a06"
       },
-      "description": "Register workspace terminals and exchange mail between agents in vvorkflow.",
+      "description": "Legacy mail plugin for vvorkflow 0.15.0. Use the installed IDE for new installations and updates.",
       "homepage": "https://github.com/vulpes-facility/vvorkflow"
     },
     {

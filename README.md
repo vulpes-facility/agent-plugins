@@ -9,12 +9,8 @@ claude plugin marketplace add vulpes-facility/agent-plugins
 claude plugin install <plugin>@vulpes
 ```
 
-For vvorkflow mail in Codex, use the same marketplace.
-
-```
-codex plugin marketplace add vulpes-facility/agent-plugins
-codex plugin add vvorkflow-mail@vulpes
-```
+For [vvorkflow mail](https://github.com/vulpes-facility/vvorkflow#install-the-workspace-mail-plugin), use the plugin in the installed IDE.\
+In a new workspace terminal, run `vv plugin install codex`, `vv plugin install claude` or `vv plugin install agy`.
 
 ## Plugins
 
@@ -22,13 +18,16 @@ codex plugin add vvorkflow-mail@vulpes
 | --- | --- | --- |
 | `gh-vulpes-shapeup` | Run Shape Up on GitHub Issues and Projects by asking Claude: pitches and bets, scopes on the hill, cooldown work and bugs, completion reports and audits. | [`vulpes-facility/gh-vulpes-shapeup`](https://github.com/vulpes-facility/gh-vulpes-shapeup), `plugins/gh-vulpes-shapeup` |
 | `vulpes-conventions` | Architecture and code conventions for software projects in any stack: server layers, API contracts, data stores, messages, client apps, mobile releases, observability, containers, Kubernetes, cloud providers, and git. | [`vulpes-facility/vulpes-conventions`](https://github.com/vulpes-facility/vulpes-conventions), `plugins/vulpes-conventions` |
-| `vvorkflow-mail` | Register workspace terminals and exchange mail between agents in vvorkflow. | [`vulpes-facility/vvorkflow`](https://github.com/vulpes-facility/vvorkflow), `plugins/vvorkflow-mail` |
+| `vvorkflow-mail` | Keep existing installations on 1.7.0 until the user switches to the IDE copy. | [`vulpes-facility/vvorkflow`](https://github.com/vulpes-facility/vvorkflow/tree/v0.15.0/plugins/vvorkflow-mail), pinned to the commit for v0.15.0 |
 | `vwiki` | Wiki mechanics for OKF knowledge bundles: the `vwiki` CLI, its ruleset, and five agent skills (init, seed, flush, validate, migrate). | The build of a private repository, in [`plugins/vwiki`](plugins/vwiki) |
 
 ## Adding a plugin
 
 - A plugin of a public repository stays in that repository, next to the tool it drives, and this marketplace points at it with a `git-subdir` source.
   The tool's own tests keep the plugin in step with it, and users get it from the repository's default branch.
+  The exception is `vvorkflow-mail`.\
+  This catalog MUST keep its old entry at the last standalone source commit.\
+  Only an IDE release can distribute a new version.
 - A plugin whose source is private is published here as its build, since users without access to the private repository could not fetch it.
   The private repository builds the plugin, bundling, minifying or obfuscating its code, and its release puts the build
   under `plugins/<plugin>` with a relative source, or publishes it as an `archive` pinned with `sha256` or as an `npm` package when it is large.
