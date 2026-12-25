@@ -9,12 +9,7 @@ claude plugin marketplace add vulpes-facility/agent-plugins
 claude plugin install <plugin>@vulpes
 ```
 
-For vvorkflow mail in Codex, use the same marketplace.
-
-```
-codex plugin marketplace add vulpes-facility/agent-plugins
-codex plugin add vvorkflow-mail@vulpes
-```
+The Pager plugin of vvorkflow ships inside the vvorkflow IDE, which installs it from its own Settings, so it is not in this marketplace.
 
 ## Plugins
 
@@ -22,7 +17,6 @@ codex plugin add vvorkflow-mail@vulpes
 | --- | --- | --- |
 | `gh-vulpes-shapeup` | Run Shape Up on GitHub Issues and Projects by asking Claude: pitches and bets, scopes on the hill, cooldown work and bugs, completion reports and audits. | [`vulpes-facility/gh-vulpes-shapeup`](https://github.com/vulpes-facility/gh-vulpes-shapeup), `plugins/gh-vulpes-shapeup` |
 | `vulpes-conventions` | Architecture and code conventions for software projects in any stack: server layers, API contracts, data stores, messages, client apps, mobile releases, observability, containers, Kubernetes, cloud providers, and git. | [`vulpes-facility/vulpes-conventions`](https://github.com/vulpes-facility/vulpes-conventions), `plugins/vulpes-conventions` |
-| `vvorkflow-mail` | Register workspace terminals and exchange mail between agents in vvorkflow. | [`vulpes-facility/vvorkflow`](https://github.com/vulpes-facility/vvorkflow), `plugins/vvorkflow-mail` |
 | `vwiki` | Wiki mechanics for OKF knowledge bundles: the `vwiki` CLI, its ruleset, and five agent skills (init, seed, flush, validate, migrate). | The build of a private repository, in [`plugins/vwiki`](plugins/vwiki) |
 
 ## Adding a plugin
